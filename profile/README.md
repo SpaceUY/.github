@@ -1,29 +1,30 @@
-## SpaceDev: AI, Blockchain & Web3 Dev Experts
+## SpaceDev
 
 <img align="left" src="https://github.com/SpaceUY/.github/blob/main/raw/main/assets/githubPortada.png#gh-light-mode-only" width="100%"/>
 <img align="left" src="https://github.com/SpaceUY/.github/blob/main/raw/main/assets/githubPortada.png#gh-dark-mode-only" width="100%"/>
 
 
+**Blockchain development company offering Web3 engineering, traditional software development, IT staff augmentation, AI development, and blockchain security auditing.**
 
-We build cutting-edge technology for the next generation of applications.
-Our mission is simple: empower clients by transforming their ideas into extraordinary products.
+We transform complex ideas into scalable digital products, combining startup agility with engineering precision.
 
-**How we do it**
+### Our Expertise
 
-Product Discovery → Quickly validate business and product ideas through a lean, insight-driven approach.
-Blockchain & AI Consulting + Development → Build smarter, decentralized, and future-proof solutions using advanced technologies.
-Web & Mobile Development → From full-stack apps to sleek mobile products, traditional software done exceptionally well.
-IT Staff Augmentation → Scale your tech team fast with vetted experts ready to deliver.
+- **[Blockchain Development](https://spacedev.io/blockchain-development-services)**: DeFi, dApps, NFTs, DAOs, and smart contracts across Ethereum, Aptos, Solana, and other ecosystems.
+- **[Innovative Web & Mobile](https://spacedev.io/innovative-web-and-mobile-solutions)**: Full-stack web and mobile apps using React, Node.js, React Native, and modern cloud infrastructure.
+- **[IT Staff Augmentation](https://spacedev.io/staff-augmentation)**: Pre-vetted nearshore engineers, ready in under 2 weeks.
+- **[Agentic AI Development](https://spacedev.io/agentic-ai-development)**: Dedicated AI engineering pods: LLM integration, agentic workflows, and RAG pipelines.
+- **[Product Discovery](https://spacedev.io/product-discovery)**: Strategy sprints and MVP definition before writing a line of code.
+- **[BlockAudit: Blockchain Security](https://spacedev.io/blockaudit-smart-contract-and-blockchain-security)**: Smart contract and blockchain security auditing.
 
-**Expertise**
+### By the numbers
 
-Our engineers design, architect, and implement blockchain protocols, smart contracts, DeFi and NFT platforms, AI agents, and full-stack web and mobile apps.
-From AI-powered back ends to secure token economies, we deliver the technical expertise to make your product happen: fast, reliable, and future-ready.
+- 8 years in business
+- 70+ team members across 5 countries
+- 200+ successful projects delivered
+- 50+ perfect 5-star ratings on Clutch
+- Recognized as Top 5 Blockchain Companies worldwide by Clutch
 
-* 📈 40+ five-star reviews on Clutch
-* 💻 11+ years of Full-Stack experience
-* ⛓️ 6+ years of Blockchain expertise
-* 🤝 160+ long-term projects delivered
-* 🏅 Top 5 Global Blockchain Development Companies (Clutch)
+---
 
-### Finally: Your Fast, Trusted and Flexible Tech Partner.
+[Contact us](https://spacedev.io/blockchain-development-services) · [About us](https://spacedev.io/about-us) · [Case studies](https://spacedev.io/our-work) · [Careers](https://spacedev.io/careers) · [Blog](https://spacedev.io/blog) · [Press](https://spacedev.io/spacedev-in-the-media)
